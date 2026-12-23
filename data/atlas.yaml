@@ -1,0 +1,22 @@
+# Settings of the Dyla atlas. Read by tools/build_atlas.py.
+id: dyla
+short: "Dyla"
+name: "Workshop on Dynamic Languages and Applications"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/Dyla_atlas
+site: https://atlas-science.github.io/Dyla_atlas/
+intro: >-
+  Every circle is a person who took part in Dyla, the Workshop on Dynamic Languages and Applications:
+  a workshop on dynamic languages such as Python and JavaScript, where a program may change while it runs.
+  It met with PLDI 2014; other meetings were held with other conferences.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the other meetings, and the organizers of 2014.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

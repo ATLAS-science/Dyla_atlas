@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Papers,,,,dyla2014.txt
+1,2014,paper,I Know It When I See It: Observable Races in JavaScript Applications,Erdal Mutlu; Serdar Tasiran; Benjamin Livshits,Papers,,dyla2014.txt
+1,2014,paper,Debugging at Full Speed,Chris Seaton; Michael L. Van de Vanter; Michael Haupt,Papers,,dyla2014.txt
+1,2014,paper,Typed Lua: An Optional Type System for Lua,André Murbach Maidl; Fabio Mascarenhas; Roberto Ierusalimschy,Papers,,dyla2014.txt
+1,2014,paper,List-based Monadic Computations for Dynamically Typed Languages,Wim Vanderbauwhede,Papers,,dyla2014.txt
+1,2014,paper,Python Interpreter Performance Deconstructed,Gergö Barany,Papers,,dyla2014.txt
