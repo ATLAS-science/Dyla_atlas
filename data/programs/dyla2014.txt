@@ -1,0 +1,9 @@
+# Dyla 2014, held with PLDI 2014
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+I Know It When I See It: Observable Races in JavaScript Applications | Erdal Mutlu {Erdal Mutlu Dblpbfaxhfgf}; Serdar Tasiran {Serdar Tasiran Dblpiixbeee}; Benjamin Livshits {Benjamin Livshits Dblpegxcjce}
+Debugging at Full Speed | Chris Seaton {Chris Seaton Dblpbfaxjjdh}; Michael L. Van de Vanter {Michael L. Van de Vanter Dblpacxeghe}; Michael Haupt {Michael Haupt Dblpfaxfaicyd}
+Typed Lua: An Optional Type System for Lua | André Murbach Maidl {André Murbach Maidl Dblpjixbjfj}; Fabio Mascarenhas {Fabio Mascarenhas Dblpiaxfbjd}; Roberto Ierusalimschy {Roberto Ierusalimschy Dblpjaxeffh}
+List-based Monadic Computations for Dynamically Typed Languages | Wim Vanderbauwhede {Wim Vanderbauwhede Dblpbbxcibf}
+Python Interpreter Performance Deconstructed | Gergö Barany {Gergö Barany Dblpcdxiggj}
